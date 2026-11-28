@@ -1,0 +1,443 @@
+{
+ "participants": [
+  {
+   "name": "Jiaming Xu",
+   "team": "",
+   "country": "China",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-5NTK-TT"
+  },
+  {
+   "name": "Miguel Reis",
+   "team": "",
+   "country": "Portugal",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-4R5D-CP"
+  },
+  {
+   "name": "Alvaro Cab",
+   "team": "",
+   "country": "Mexico",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Anastasija Leka",
+   "team": "",
+   "country": "Bosnia and Herzegovina",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Angel Jhoan Chavez Beltran",
+   "team": "Santiago Montoya Henao",
+   "country": "Colombia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Anil Demir",
+   "team": "",
+   "country": "Georgia",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Behina Az",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Bereket Techale",
+   "team": "",
+   "country": "Ethiopia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Burnt in Deep",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Chaimae Jafari",
+   "team": "",
+   "country": "Morocco",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Chayan Roy",
+   "team": "",
+   "country": "India",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Dewaraja Malawarage Navindu Sachintha",
+   "team": "",
+   "country": "Sri Lanka",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "DOBLEM",
+   "team": "Juan Pablo Marín, Mariana Mora",
+   "country": "Spain",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Eyup Kokel",
+   "team": "",
+   "country": "United States",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Fabliha Afaf Matin",
+   "team": "",
+   "country": "Bangladesh",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Hamid Shabani",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "INDULEKHA",
+   "team": "",
+   "country": "India",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Jennifer Paola Rivas Hernandez",
+   "team": "",
+   "country": "El Salvador",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "KATAMA",
+   "team": "Basile Ribas",
+   "country": "Switzerland",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "KIM, MINJAE",
+   "team": "",
+   "country": "South Korea",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Lines by Mahsa",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "m'hamed chaouchi",
+   "team": "",
+   "country": "Algeria",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Mert Akgul",
+   "team": "Mert Akgul, Cagla Orem",
+   "country": "United Kingdom",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Miray Sözen",
+   "team": "",
+   "country": "Germany",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Mohsen Dami",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Nguyen Than Tu Lap",
+   "team": "",
+   "country": "Vietnam",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "nyatuinc",
+   "team": "",
+   "country": "Indonesia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Prajan Shetty",
+   "team": "Romina Martinez",
+   "country": "India",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "pure- NQK",
+   "team": "",
+   "country": "Libya",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Ratnesh Saxena",
+   "team": "",
+   "country": "India",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Sadat Awudu Salam",
+   "team": "",
+   "country": "Ghana",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Sadik Ceren Eryilmaz",
+   "team": "",
+   "country": "France",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Saujan Narayan Shrestha",
+   "team": "",
+   "country": "Nepal",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Shirley Yi Jia You",
+   "team": "My Anh Chung",
+   "country": "Australia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Siyeon Oh",
+   "team": "",
+   "country": "United Kingdom",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Tabark Mohammed Ghazi",
+   "team": "",
+   "country": "Iraq",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Ubaidullah Afzal",
+   "team": "",
+   "country": "United Arab Emirates",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "VIDE NOIR",
+   "team": "",
+   "country": "Saudi Arabia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Yu-Cheng Wang",
+   "team": "",
+   "country": "Taiwan",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Zaineh Jamal Hussein Abueed",
+   "team": "",
+   "country": "Jordan",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Zulejha",
+   "team": "",
+   "country": "North Macedonia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "方皓 (Fang Hao)",
+   "team": "",
+   "country": "China",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  }
+ ],
+ "entries": {
+  "DM-4R5D-CP": {
+   "code": "DM-4R5D-CP",
+   "name": "Miguel Reis",
+   "country": "Portugal",
+   "cat": "A",
+   "title": "The Space of Absence",
+   "setting": "Site-independent memorial, conceived for a quiet public garden or civic square. Adaptable to different urban and cultural settings, in Iran or elsewhere.",
+   "paras": [
+    "How can architecture give presence to those who are no longer here? The Space of Absence is a contemplative memorial dedicated to the individuals who lost their lives in Iran in January 2026. Two monumental stone walls, separated by a narrow vertical opening, transform absence into an architectural experience. The void is not an emptiness to be filled, but a place where memory becomes visible through light.",
+    "At the heart of the memorial, a living tree symbolises resilience, continuity and hope. A shallow reflecting pool captures the changing sky, while integrated stone benches offer visitors a place for private reflection or collective remembrance. The architectural composition creates a sequence of experiences: approach, threshold, silence, contemplation and return. Natural light moves across the stone surfaces throughout the day, allowing the memorial to evolve with time and the seasons.",
+    "The design responds to the human stories of Mashhad, Rasht, Tehran, Shiraz and Isfahan, honouring courage, compassion, loss and the dignity of each individual. Conceived within a maximum envelope of 5.00 × 5.00 × 6.00 metres, the memorial combines restrained geometry, durable materials and a compact, potentially buildable structure. Rather than representing tragedy through spectacle or numbers, the project offers an intimate and universal space where grief can be expressed without words.",
+    "The Space of Absence is not simply a monument to those who have died. It is a living place for those who remember."
+   ],
+   "facts": [],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-4r5d-cp-1.jpg",
+     "cap": "Presentation board — The Space of Absence"
+    }
+   ]
+  },
+  "DM-5NTK-TT": {
+   "code": "DM-5NTK-TT",
+   "name": "Jiaming Xu",
+   "country": "China",
+   "cat": "B",
+   "title": "A Place to Hold the Light",
+   "setting": "Freestanding object for a quiet garden, plaza or public threshold",
+   "paras": [
+    "A Place to Hold the Light is an abstract memorial object for the people remembered by this competition. Two interlocking stone arches leave a narrow opening between them. A translucent inner panel catches a warm beam, turning an empty passage into a quiet place to pause.",
+    "The form answers Story IV, the account of a small shop that opened its door to people seeking shelter. The object does not depict an event or a person. It holds the idea of refuge at the scale of a doorway, where an open threshold can remain meaningful after the person who opened it is gone."
+   ],
+   "facts": [
+    [
+     "Material",
+     "Pale limestone, translucent glass and concealed warm light"
+    ],
+    [
+     "Dimensions",
+     "Approx. 2.4 m H × 1.8 m W × 0.9 m D"
+    ]
+   ],
+   "note": "AI-assisted visual studies: OpenAI ImageGen generated the two visual studies. The memorial concept, title, material description and final selection were directed by the entrant.",
+   "imgs": [
+    {
+     "src": "img/dm-5ntk-tt-1.jpg",
+     "cap": "View 01"
+    },
+    {
+     "src": "img/dm-5ntk-tt-2.jpg",
+     "cap": "View 02"
+    }
+   ]
+  }
+ }
+}
