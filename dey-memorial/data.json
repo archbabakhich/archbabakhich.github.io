@@ -19,6 +19,15 @@
    "entry": "DM-5NTK-TT"
   },
   {
+   "name": "Yu-Cheng Wang",
+   "team": "",
+   "country": "Taiwan",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-FXC3-BD"
+  },
+  {
    "name": "Eyup Kokel",
    "team": "",
    "country": "United States",
@@ -275,15 +284,6 @@
    "entry": null
   },
   {
-   "name": "Yu-Cheng Wang",
-   "team": "",
-   "country": "Taiwan",
-   "cats": [
-    "B"
-   ],
-   "entry": null
-  },
-  {
    "name": "Miray Sözen",
    "team": "",
    "country": "Germany",
@@ -390,6 +390,15 @@
     "A"
    ],
    "entry": null
+  },
+  {
+   "name": "Kuniyuki Okuyama",
+   "team": "",
+   "country": "Japan",
+   "cats": [
+    "B"
+   ],
+   "entry": null
   }
  ],
  "entries": {
@@ -445,6 +454,25 @@
     {
      "src": "img/dm-5ntk-tt-2.jpg",
      "cap": "View 02"
+    }
+   ]
+  },
+  "DM-FXC3-BD": {
+   "code": "DM-FXC3-BD",
+   "name": "Yu-Cheng Wang",
+   "country": "Taiwan",
+   "cat": "B",
+   "title": "The Space Kept Open",
+   "setting": "Indoor gallery with side daylight",
+   "paras": [
+    "On Qadamgah Street in Shiraz, a florist opened his shop to people fleeing gunfire. He was reported killed that evening. Two curved bronze plates hold open a small space in memory of that act. Their edges slope low at the approach, where the pale stone continues into the hollow. From there, a narrow seam of daylight is visible between the plates. Walk around the work and that seam closes, then reappears from the other side. The dark outer patina gives way to a warmer brushed surface inside. The hollow stays empty, leaving room to think of the person who opened the door and each person he tried to shelter."
+   ],
+   "facts": [],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-fxc3-bd-1.jpg",
+     "cap": "Presentation sheet — The Space Kept Open"
     }
    ]
   }
