@@ -410,15 +410,6 @@
    "entry": null
   },
   {
-   "name": "Amro",
-   "team": "",
-   "country": "Denmark",
-   "cats": [
-    "A"
-   ],
-   "entry": null
-  },
-  {
    "name": "Thomas Miller",
    "team": "",
    "country": "United States",
@@ -437,12 +428,30 @@
    "entry": null
   },
   {
+   "name": "Amro",
+   "team": "",
+   "country": "Denmark",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
    "name": "Agape Legesse",
    "team": "",
    "country": "Ethiopia",
    "cats": [
     "A",
     "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "LightSpace",
+   "team": "",
+   "country": "Australia",
+   "cats": [
+    "A"
    ],
    "entry": null
   }
