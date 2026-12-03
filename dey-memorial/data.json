@@ -28,6 +28,15 @@
    "entry": "DM-FXC3-BD"
   },
   {
+   "name": "Jihoon Song",
+   "team": "",
+   "country": "Republic of Korea",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-FVWW-HF"
+  },
+  {
    "name": "Eyup Kokel",
    "team": "",
    "country": "United States",
@@ -527,6 +536,15 @@
     "A"
    ],
    "entry": null
+  },
+  {
+   "name": "Bianchi Spiazzi Art",
+   "team": "Maura Bianchi, Ugo Spiazzi",
+   "country": "Italy",
+   "cats": [
+    "A"
+   ],
+   "entry": null
   }
  ],
  "entries": {
@@ -617,6 +635,38 @@
     {
      "src": "img/dm-fxc3-bd-3.jpg",
      "cap": "Rear oblique"
+    }
+   ]
+  },
+  "DM-FVWW-HF": {
+   "code": "DM-FVWW-HF",
+   "name": "Jihoon Song",
+   "country": "Republic of Korea",
+   "cat": "B",
+   "title": "What the Sling Still Holds",
+   "setting": "Site-independent indoor memorial or gallery",
+   "paras": [
+    "In the competition’s Story I, a firefighter in Mashhad carries an injured stranger. This sculpture gives that act a visible load path. A piece of basalt rests in two crossed slings. Four lengths of cloth take its weight upward before two steel uprights carry it back to the floor. An open space stays beneath the stone. From the front you see the weight. From the side you see what takes it. The proposed sculpture is portable and person-sized, with space around it for a quiet pause. Its subject is the decision to carry someone whose name you may never learn."
+   ],
+   "facts": [
+    [
+     "Material",
+     "Dark basalt ovoid; two crossed linen-faced slings with four visible steel anchors; blackened steel frame and secured base"
+    ],
+    [
+     "Dimensions",
+     "1550 × 650 × 1820 mm overall; stone approx. 480 × 310 × 240 mm"
+    ]
+   ],
+   "note": "The entrant set the creative direction and briefed the project in natural language. AI helped develop the design, produce the visualisations and lay out the sheet.",
+   "imgs": [
+    {
+     "src": "img/dm-fvww-hf-1.jpg",
+     "cap": "Overall view (AI-assisted proposal render)"
+    },
+    {
+     "src": "img/dm-fvww-hf-2.jpg",
+     "cap": "Side detail (AI-assisted proposal render)"
     }
    ]
   }
