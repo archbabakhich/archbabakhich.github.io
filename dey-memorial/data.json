@@ -716,7 +716,7 @@
    "cats": [
     "B"
    ],
-   "entry": null
+   "entry": "DM-F69F-FE"
   },
   {
    "name": "Shu Ching",
@@ -1279,6 +1279,35 @@
     {
      "src": "img/dm-znks-tb-1.jpg",
      "cap": "Presentation board — 422 shafts"
+    }
+   ]
+  },
+  "DM-F69F-FE": {
+   "code": "DM-F69F-FE",
+   "name": "Daegyeom Hwang",
+   "country": "Republic of Korea",
+   "cat": "B",
+   "title": "The Weight of a Sheet",
+   "setting": "Story IV: Qadamgah Street, Shiraz. Proposed setting: a quiet indoor public space.",
+   "paras": [
+    "A sheet of florist's wrapping paper weighs almost nothing. Casting those folds in bronze gives them enough weight to hold open a door. The gesture recalls Gholamreza Zareh, who opened his flower shop on Qadamgah Street in Shiraz to people seeking shelter.",
+    "Only the outline of the door remains. A visitor can pass through the empty frame without touching anything. At floor level, one crease in the bronze can receive a single cut stem. When it wilts, someone can return and replace it. The passage stays open between visits."
+   ],
+   "facts": [
+    [
+     "Material",
+     "Blackened steel tube, cast bronze, cut flower"
+    ],
+    [
+     "Dimensions",
+     "Approx. 1.23 m W × 1.19 m D × 2.14 m H"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-f69f-fe-1.jpg",
+     "cap": "Presentation board — The Weight of a Sheet"
     }
    ]
   }
