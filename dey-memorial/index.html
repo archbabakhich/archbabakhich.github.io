@@ -134,6 +134,8 @@ section.blk{padding:84px 0 12px}
 .names a{text-decoration:none;display:block}
 .names a .n::after{content:"  ◆";font-size:9px;color:var(--gold);vertical-align:2px}
 .names a:hover .n{color:var(--gold2)}
+.names li.wk{padding:9px 0}.names li.wk a{display:flex;align-items:center;gap:14px}.names li.wk .tx{display:block;min-width:0}.names .t{display:block;font:italic 400 14px var(--display);color:var(--gold2);margin-top:1px}.ic{flex:none;width:58px;height:58px;object-fit:cover;object-position:top;border:1px solid var(--gold);border-radius:3px;background:var(--panel);transition:transform .35s,box-shadow .35s}.names li.wk a:hover .ic{transform:scale(1.07);box-shadow:0 0 0 3px rgba(201,166,107,.25)}.names li.wk a .n::after{content:none}
+.strip{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-8px 0 30px;padding:16px 18px;border:1px solid var(--line);background:var(--panel)}.strip .sl{font:500 10.5px var(--body);letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-right:8px}.strip .ic{width:64px;height:64px;display:block}.strip a:hover .ic{transform:scale(1.07);box-shadow:0 0 0 3px rgba(201,166,107,.25)}
 .none{color:var(--muted);padding:30px 0}
 
 /* Entry page */
@@ -214,7 +216,7 @@ footer .sup i{font-style:normal;color:var(--gold);padding:0 8px}
   <nav class="top"><div class="wrap">
     <button class="brand" id="brand" aria-label="Back to the gallery start"><small>Lion &amp; Sun Association</small><b>Dey Memorial Gallery</b></button>
     <div class="menu" role="navigation" aria-label="Sections">
-      <button data-go="entries">Entries</button><button data-go="jury">Jury</button><button data-go="index">Participants</button>
+      <button data-go="index">Participants</button><button data-go="jury">Jury</button>
     </div>
   </div></nav>
   <div class="wrap" id="app" aria-live="polite"></div>
@@ -260,7 +262,9 @@ function renderNames(){
     groups[l].forEach(function(p){
       var sub=[p.country].concat(p.team?['with '+p.team]:[]).join(' · ');
       var inner='<span class="n">'+esc(p.name)+'</span><span class="s">'+esc(sub)+'</span>';
-      h+='<li>'+(p.entry?'<a href="#'+slug(p.entry)+'" title="View work">'+inner+'</a>':inner)+'</li>';
+      if(p.entry){var e=DATA.entries[p.entry],src=e&&e.imgs&&e.imgs[0]?e.imgs[0].src:'';
+        h+='<li class="wk"><a href="#'+slug(p.entry)+'" title="View work: '+esc(e?e.title:'')+'"><img class="ic" loading="lazy" src="'+esc(src.replace('img/','img/th-'))+'" onerror="this.onerror=null;this.src=\''+esc(src)+'\'" alt="'+esc(e?e.title:'')+'"><span class="tx">'+inner+'<span class="t">'+esc(e?e.title:'')+'</span></span></a></li>'}
+      else h+='<li>'+inner+'</li>';
     });
     h+='</ul></div>';
   });
@@ -277,21 +281,14 @@ function renderList(){
    '<h1>Dey <em>Memorial</em></h1><p class="sub">A memorial for those killed in Iran, January 2026</p>'+
    '<div class="rule"><i></i></div>'+
    '<div class="stats"><div><b>'+total+'</b><span>Participants</span></div><div><b>'+Object.keys(countries).length+'</b><span>Countries</span></div><div><b>'+codes.length+'</b><span>Works on view</span></div><div><b>2</b><span>Categories</span></div></div></header>';
-  h+='<section class="blk" id="entries"><div class="sh rv"><span class="no">I</span><h2>Entries on view</h2></div>'+
-     '<p class="lede rv">Works received so far. New entries are added as they arrive.</p><div class="grid">';
-  codes.forEach(function(c){
-    var e=DATA.entries[c],im=e.imgs&&e.imgs[0];
-    h+='<a class="card rv" href="#'+slug(c)+'"><div class="ph">'+(im?'<img loading="lazy" src="'+esc(im.src)+'" alt="'+esc(e.title)+' — '+esc(e.name)+'">':'')+'<span class="view">View the work</span></div>'+
-       '<div class="cap"><div class="cat">Category '+esc(e.cat)+' &middot; '+catName(e.cat)+'</div><h3>'+esc(e.title)+'</h3><div class="by">'+esc(e.name)+' <span>&middot; '+esc(e.country)+'</span></div></div></a>';
-  });
-  h+='</div></section>';
+  h+='<section class="blk" id="index" style="padding-top:64px"><div class="sh rv"><span class="no">I</span><h2>Participants</h2></div>';
+  h+='<div class="strip rv"><span class="sl">Works on view</span>'+codes.map(function(c){var e=DATA.entries[c],src=e.imgs[0].src;return '<a href="#'+slug(c)+'" title="'+esc(e.title)+' — '+esc(e.name)+'"><img class="ic" src="'+esc(src.replace('img/','img/th-'))+'" onerror="this.onerror=null;this.src=\''+esc(src)+'\'" alt="'+esc(e.title)+'"></a>'}).join('')+'</div>';
+  h+='<div class="tools"><input id="q" type="search" placeholder="Search name, team or country" value="'+esc(query)+'" aria-label="Search participants"><div class="chips" role="group" aria-label="Filter">';
+  [['all','All'],['open','Work shown'],['A','Architecture'],['B','Art']].forEach(function(f){h+='<button class="chip" data-f="'+f[0]+'" aria-pressed="'+(filter===f[0])+'">'+f[1]+'</button>'});
+  h+='</div></div><p class="count" id="cnt"></p><div id="nl"></div></section>';
   h+='<div class="band"><section class="blk" id="jury" style="padding-top:60px"><div class="sh rv"><span class="no">II</span><h2>The jury</h2></div><div class="jurors">'+
    JURY.map(function(j){return '<figure class="juror rv" style="margin:0"><div class="pt"><img loading="lazy" src="img/'+j[0]+'.jpg" alt="'+esc(j[1])+'"></div><b>'+esc(j[1])+'</b><span class="role">'+esc(j[2])+'</span></figure>'}).join('')+
    '</div><div class="orgn rv"><div class="pt"><img loading="lazy" src="img/organiser-babak.jpg" alt="Babak Mohamadzadeh"></div><div><small>Organiser in charge</small><b>Babak Mohamadzadeh</b><span>Lion &amp; Sun Association &middot; Düsseldorf, Germany</span></div></div></section></div>';
-  h+='<section class="blk" id="index"><div class="sh rv"><span class="no">III</span><h2>Participants</h2></div>'+
-   '<div class="tools"><input id="q" type="search" placeholder="Search name, team or country" value="'+esc(query)+'" aria-label="Search participants"><div class="chips" role="group" aria-label="Filter">';
-  [['all','All'],['open','Work shown'],['A','Architecture'],['B','Art']].forEach(function(f){h+='<button class="chip" data-f="'+f[0]+'" aria-pressed="'+(filter===f[0])+'">'+f[1]+'</button>'});
-  h+='</div></div><p class="count" id="cnt"></p><div id="nl"></div></section>';
   app.innerHTML=h;
   renderNames();
   var q=document.getElementById('q');
