@@ -743,7 +743,7 @@
    "cats": [
     "A"
    ],
-   "entry": null
+   "entry": "DM-ZNKS-TB"
   },
   {
    "name": "Warapon Suriya",
@@ -1257,6 +1257,28 @@
     {
      "src": "img/dm-fvww-hf-2.jpg",
      "cap": "Side detail (AI-assisted proposal render)"
+    }
+   ]
+  },
+  "DM-ZNKS-TB": {
+   "code": "DM-ZNKS-TB",
+   "name": "Yildiray Yanik",
+   "country": "Germany",
+   "cat": "A",
+   "title": "422 shafts",
+   "setting": "A neighbourhood park in a Kashan-inspired urban setting, Iran",
+   "paras": [
+    "422 shafts commemorates the people killed during the January 2026 protests in Iran. The title draws on the 4,219 deaths documented by Iran Human Rights in its September 2026 report. Each shaft stands for ten people. Known names are engraved on the steel so that a visitor can stop at one name and spend a moment with the person it belongs to.",
+    "A square steel canopy, five metres on each side, suspends 404 movable rods. From the park they form a continuous field that visitors can enter from any side. You reach out and part the first rods with your hand, then find your way through the rows. As the rods fall back into place behind you, the open park gives way to a sheltered clearing. A steel wall carries the canopy and forms the backrest for two benches, supported by the remaining eighteen rods.",
+    "As you pass, neighbouring rods touch and ring. The sound follows your steps for a moment and then fades. You can sit, read a name or let your eyes rest on the park through the rods. People can stop together without having to speak. Someone who has come alone can stay for as long as they need. The gravel shifts underfoot and keeps the marks of those who have passed through.",
+    "When the clearing is empty, the wind can set the rods in motion. The memorial becomes a wind chime, then falls quiet again. In this way remembrance stays part of the life of the park, carried by a visitor passing through or by a gust on an otherwise quiet day."
+   ],
+   "facts": [],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-znks-tb-1.jpg",
+     "cap": "Presentation board — 422 shafts"
     }
    ]
   }
