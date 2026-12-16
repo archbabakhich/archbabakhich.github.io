@@ -37,6 +37,24 @@
    "entry": "DM-FVWW-HF"
   },
   {
+   "name": "Daegyeom Hwang",
+   "team": "",
+   "country": "Republic of Korea",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-F69F-FE"
+  },
+  {
+   "name": "Yildiray Yanik",
+   "team": "",
+   "country": "Germany",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-ZNKS-TB"
+  },
+  {
    "name": "Eyup Kokel",
    "team": "",
    "country": "United States",
@@ -710,15 +728,6 @@
    "entry": null
   },
   {
-   "name": "Daegyeom Hwang",
-   "team": "",
-   "country": "Republic of Korea",
-   "cats": [
-    "B"
-   ],
-   "entry": "DM-F69F-FE"
-  },
-  {
    "name": "Shu Ching",
    "team": "",
    "country": "Taiwan",
@@ -735,15 +744,6 @@
     "A"
    ],
    "entry": null
-  },
-  {
-   "name": "Yildiray Yanik",
-   "team": "",
-   "country": "Germany",
-   "cats": [
-    "A"
-   ],
-   "entry": "DM-ZNKS-TB"
   },
   {
    "name": "Warapon Suriya",
@@ -1133,6 +1133,88 @@
    "cats": [
     "A",
     "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Youcef Fares Belhedid",
+   "team": "",
+   "country": "Algeria",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Md. Nazmul Hasan Bhuiyan",
+   "team": "",
+   "country": "Bangladesh",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Dey Studio",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Vu Manh Tuan",
+   "team": "Nguyen Hoang Duc, Nguyen Thanh Nam",
+   "country": "Vietnam",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Widodo Saputro",
+   "team": "",
+   "country": "Indonesia",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Yasaman Jalaian",
+   "team": "",
+   "country": "United States",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Shad",
+   "team": "",
+   "country": "Germany",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Rana Al-Mahdi",
+   "team": "Yuones Alkholani, Nada Al-Samhari",
+   "country": "Yemen",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Mercy Muñoz Asencio",
+   "team": "",
+   "country": "Peru",
+   "cats": [
+    "A"
    ],
    "entry": null
   }
