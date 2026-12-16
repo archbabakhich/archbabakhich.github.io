@@ -208,6 +208,7 @@ footer .sup i{font-style:normal;color:var(--gold);padding:0 8px}
 .dl2 .tt b{display:block;font:500 11px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase}.dl2 .tt small{display:none}
 @media(max-width:640px){.dl2{padding:10px 18px 10px 12px;gap:10px}.dl2 .tt b{font-size:10px;letter-spacing:.16em}}
 .menu button[data-go="jury"],.menu button[data-go="jury"]:hover{color:#FF1A1A!important}.menu button[data-go="jury"]::after{background:#FF1A1A}
+.dl2.sec{margin-top:12px}
 </style>
 </head>
 <body>
@@ -288,7 +289,7 @@ function renderList(){
   var h='<header class="hero-g rv"><div class="eyebrow">Lion &amp; Sun Architecture Studio</div>'+
    '<h1>Dey <em>Memorial</em></h1><p class="sub">A memorial for those killed in Iran, January 2026</p>'+
    '<div class="rule"><i></i></div>'+
-   '<div class="herodl"><a class="dl2" href="Dey_Memorial_Catalogue.pdf" download><span class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></span><span class="tt"><b>Download catalogue of works</b><small>PDF · A4 landscape</small></span></a></div>'+
+   '<div class="herodl"><a class="dl2" href="Dey_Memorial_Catalogue.pdf" download><span class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></span><span class="tt"><b>Download catalogue of works</b><small>PDF · A4 landscape</small></span></a><br><a class="dl2 sec" href="Dey_Memorial_Competition_Brief.pdf" download><span class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></span><span class="tt"><b>Download competition brief</b><small>PDF · A4 landscape</small></span></a></div>'+
    '<div class="stats"><div><b>'+total+'</b><span>Participants</span></div><div><b>'+Object.keys(countries).length+'</b><span>Countries</span></div><div><b>'+codes.length+'</b><span>Works on view</span></div><div><b>2</b><span>Categories</span></div></div></header>';
   h+='<section class="blk" id="index" style="padding-top:64px"><div class="sh rv"><span class="no">I</span><h2>Participants</h2></div>';
   h+='<div class="strip rv"><span class="sl">Works on view</span>'+codes.map(function(c){var e=DATA.entries[c],src=e.imgs[0].src;return '<a href="#'+slug(c)+'" title="'+esc(e.title)+' — '+esc(e.name)+'"><img class="ic" src="'+esc(src.replace('img/','img/th-'))+'" onerror="this.onerror=null;this.src=\''+esc(src)+'\'" alt="'+esc(e.title)+'"></a>'}).join('')+'</div>';
