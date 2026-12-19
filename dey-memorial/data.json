@@ -28,6 +28,15 @@
    "entry": "DM-FXC3-BD"
   },
   {
+   "name": "Thomas Miller",
+   "team": "",
+   "country": "United States",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-PJD6-P6"
+  },
+  {
    "name": "Jihoon Song",
    "team": "",
    "country": "Republic of Korea",
@@ -431,15 +440,6 @@
    "name": "Felicien Kibambazi",
    "team": "",
    "country": "Congo - Kinshasa",
-   "cats": [
-    "A"
-   ],
-   "entry": null
-  },
-  {
-   "name": "Thomas Miller",
-   "team": "",
-   "country": "United States",
    "cats": [
     "A"
    ],
@@ -1733,6 +1733,37 @@
     {
      "src": "img/dm-f69f-fe-1.jpg",
      "cap": "Presentation board — The Weight of a Sheet"
+    }
+   ]
+  },
+  "DM-PJD6-P6": {
+   "code": "DM-PJD6-P6",
+   "name": "Thomas Miller",
+   "country": "United States",
+   "cat": "A",
+   "title": "The Lamp of the House",
+   "setting": "Municipality Square, Rasht, Gilan Province, Iran",
+   "paras": [
+    "A schoolbook still marked where someone left off. A toy worn soft at the ears. When the person who lit the house is gone, it can be hard to move even the smallest thing. On 18 and 19 Dey 1404 (8 and 9 January 2026), people gathered in Rasht’s Municipality Square. Witnesses describe security forces shooting at people fleeing the burning bazaar. Some families were denied the right to mourn in public. This house makes room for their grief in the square.",
+    "Two rough-cut thresholds lead beneath an inverted pyramid. You feel the burden carried by one column. A seam of sky, like the gaps in the bazaar’s canopies, keeps the roof and walls in tension. The gap never closes. The tension is never resolved. Fifty-seven openings let in voices and rain. At dusk, light from the column makes the roof a lamp.",
+    "In Attar’s Conference of the Birds, thirty birds reach the Simorgh and recognize themselves in a single reflection. Its name echoes si morgh, ‘thirty birds’. The thirty recesses take their number from that meeting. Each keepsake recalls someone who lit a home. Beneath the same lamp, those lives can be remembered together. You can mourn in your own way. Leave something in view, tuck it inside, or sit with a name you keep to yourself. One mourner’s candle can help another find a way in. A stranger’s keepsake may give shape to a loss you aren’t ready to mourn.",
+    "Each year on 18 Dey, families may carry their offerings home. The recesses are cleaned and stand empty for a few hours. By nightfall someone may bring the first new offering. Drawn for Rasht, the memorial can stand wherever Iranians gather. A lamp kept lit until it can go home."
+   ],
+   "facts": [
+    [
+     "Dimensions",
+     "Pavilion 4.80 × 4.80 m"
+    ],
+    [
+     "Structure",
+     "Integral black concrete roof and column; 460 mm column, 175 mm wall gap"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-pjd6-p6-1.jpg",
+     "cap": "Presentation board — The Lamp of the House"
     }
    ]
   }
