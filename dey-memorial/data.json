@@ -64,6 +64,15 @@
    "entry": "DM-ZNKS-TB"
   },
   {
+   "name": "Vahid Lashgari",
+   "team": "",
+   "country": "Canada",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-6VSD-K8"
+  },
+  {
    "name": "Eyup Kokel",
    "team": "",
    "country": "United States",
@@ -1618,15 +1627,6 @@
    "entry": null
   },
   {
-   "name": "Vahid Lashgari",
-   "team": "",
-   "country": "Canada",
-   "cats": [
-    "B"
-   ],
-   "entry": null
-  },
-  {
    "name": "Shahab Aldin Shabaniyan",
    "team": "",
    "country": "Iran",
@@ -1885,6 +1885,39 @@
     {
      "src": "img/dm-pjd6-p6-1.jpg",
      "cap": "Presentation board — The Lamp of the House"
+    }
+   ]
+  },
+  "DM-6VSD-K8": {
+   "code": "DM-6VSD-K8",
+   "name": "Vahid Lashgari",
+   "country": "Canada",
+   "cat": "B",
+   "title": "THE WEIGHT WE CARRY",
+   "setting": "Photographic memorial sheet, 50 × 70 cm",
+   "paras": [
+    "Nine protest photographs taken in Toronto in February 2026 are presented together as one memorial sheet for all the victims of Dey.",
+    "The work carries the voices of those who stood in the snow in Toronto for the people killed in Iran — for all of them."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Photography, nine images on one sheet"
+    ],
+    [
+     "Size",
+     "50 × 70 cm"
+    ],
+    [
+     "Place",
+     "Toronto, February 2026"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-6vsd-k8-1.jpg",
+     "cap": "Presentation sheet — THE WEIGHT WE CARRY"
     }
    ]
   }
