@@ -1440,7 +1440,8 @@
    "team": "",
    "country": "Democratic Republic of Congo",
    "cats": [
-    "A"
+    "A",
+    "B"
    ],
    "entry": null
   },
@@ -1558,6 +1559,126 @@
    "country": "India",
    "cats": [
     "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Malak Nasser",
+   "team": "",
+   "country": "Lebanon",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Chilombe Simwami",
+   "team": "",
+   "country": "France",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "qahwah",
+   "team": "",
+   "country": "Brazil",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Yassine El mennioui",
+   "team": "",
+   "country": "Cyprus",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Ben Dror",
+   "team": "",
+   "country": "Israel",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "KS",
+   "team": "",
+   "country": "France",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Vahid Lashgari",
+   "team": "",
+   "country": "Canada",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Shahab Aldin Shabaniyan",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Shakir Khan",
+   "team": "",
+   "country": "India",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Edi Sulistiyanto",
+   "team": "",
+   "country": "Indonesia",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "parvenu",
+   "team": "dorøn rosmarin",
+   "country": "Australia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Mana Fraga",
+   "team": "",
+   "country": "Mexico",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "DK Lee",
+   "team": "",
+   "country": "Republic of Korea",
+   "cats": [
+    "A",
+    "B"
    ],
    "entry": null
   }
