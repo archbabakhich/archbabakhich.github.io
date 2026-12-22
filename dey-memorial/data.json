@@ -73,6 +73,15 @@
    "entry": "DM-6VSD-K8"
   },
   {
+   "name": "Tarpan",
+   "team": "",
+   "country": "South Korea",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-AAV9-BS"
+  },
+  {
    "name": "Eyup Kokel",
    "team": "",
    "country": "United States",
@@ -1911,15 +1920,6 @@
    "entry": null
   },
   {
-   "name": "Tarpan",
-   "team": "",
-   "country": "South Korea",
-   "cats": [
-    "B"
-   ],
-   "entry": null
-  },
-  {
    "name": "Omar Pérez Ramírez",
    "team": "Omar González Téllez",
    "country": "Mexico",
@@ -2301,6 +2301,40 @@
     {
      "src": "img/dm-6vsd-k8-1.jpg",
      "cap": "Presentation sheet — THE WEIGHT WE CARRY"
+    }
+   ]
+  },
+  "DM-AAV9-BS": {
+   "code": "DM-AAV9-BS",
+   "name": "Tarpan",
+   "country": "South Korea",
+   "cat": "B",
+   "title": "THE SECOND WEIGHT",
+   "setting": "Sculpture, patinated bronze and honed limestone",
+   "paras": [
+    "A firefighter in Mashhad lifted a wounded stranger onto his back on 8 January 2026. He died that night. For a moment, one pair of feet carried two people.",
+    "Twenty-nine bronze strips rise from the floor in a long stride. Each bends to fit a different section of the same limestone weight. Seen from the side, they form a single back. Walk around it and daylight appears between the strips. The back comes apart, line by line, while the stone stays aloft.",
+    "At either end of the stride, the bronze meets the floor. The place beneath the stone is just wide enough for a visitor's shadow."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Patinated bronze and honed limestone"
+    ],
+    [
+     "Size",
+     "Approx. 1.90 m long, 0.88 m wide, 1.71 m high"
+    ],
+    [
+     "Story",
+     "Story I — Mashhad, 8 January 2026"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-aav9-bs-1.jpg",
+     "cap": "Presentation sheet — THE SECOND WEIGHT"
     }
    ]
   }
