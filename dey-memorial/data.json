@@ -64,6 +64,15 @@
    "entry": "DM-ZNKS-TB"
   },
   {
+   "name": "fearchstudio (Elisa Fortuna)",
+   "team": "elisa fortuna",
+   "country": "Italy",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-VQGN-ZU"
+  },
+  {
    "name": "Chee Sing Tan",
    "team": "",
    "country": "Malaysia",
@@ -830,15 +839,6 @@
    "name": "Paul Josue Huaraca Toribio",
    "team": "",
    "country": "Peru",
-   "cats": [
-    "A"
-   ],
-   "entry": null
-  },
-  {
-   "name": "fearchstudio",
-   "team": "elisa fortuna",
-   "country": "Italy",
    "cats": [
     "A"
    ],
@@ -2629,6 +2629,42 @@
     {
      "src": "img/dm-gzt4-my-1.jpg",
      "cap": "Presentation sheet — AFTER ABSENCE"
+    }
+   ]
+  },
+  "DM-VQGN-ZU": {
+   "code": "DM-VQGN-ZU",
+   "name": "fearchstudio (Elisa Fortuna)",
+   "country": "Italy",
+   "cat": "A",
+   "title": "At Dawn, I See You",
+   "setting": "Site-independent, in the region of Isfahan",
+   "paras": [
+    "A place of memory, suspended between earth and sky, silence and light. The memorial has no predetermined urban location. Conceived for an austere, open landscape in the region of Isfahan, it belongs to no square, street or built context. Its relationship with the horizon and the latitude of the place becomes an integral part of its architecture.",
+    "Its massive concrete walls stand in deliberate tension, creating narrow passages, concealed spaces and deep, compressed thresholds. The visitor is drawn inside, gradually losing the perception of the surrounding landscape. There is no immediate overview, no direct passage, no easy way through. One must enter, turn, approach and experience the space.",
+    "The rough concrete preserves the traces of its making. Its imperfections, cavities and marks become part of a surface that holds memory rather than merely representing it. Circular indentations inhabit the walls: on the eastern side, an indeterminate number recalls the victims; on the western side, a multitude of marks evokes all those whose lives are bound to this memory. They are silent presences, embedded in the material.",
+    "Light becomes the measure of time. At dawn on January 8, sunlight enters through narrow vertical openings, reaching the date engraved within the concrete. On the opposite side, the setting sun and the fading light of dusk reveal another dimension of the memorial. Sunrise and sunset, beginning and ending, become two moments within the same passage.",
+    "The memorial is not intended to offer comfort. Its architecture seeks to evoke a sense of unease, confinement and introspection. Yet within its severity, light finds its way through the walls. What remains is an encounter with absence, with the weight of memory and with the fragile persistence of human presence."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Raw concrete"
+    ],
+    [
+     "Area",
+     "5 × 5 m"
+    ],
+    [
+     "Sheet",
+     "100 × 70 cm"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-vqgn-zu-1.jpg",
+     "cap": "Presentation sheet — At Dawn, I See You"
     }
    ]
   }
