@@ -73,6 +73,15 @@
    "entry": "DM-PWTA-Q2"
   },
   {
+   "name": "Deniz Günzat Işık",
+   "team": "",
+   "country": "Türkiye",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-GZT4-MY"
+  },
+  {
    "name": "Vahid Lashgari",
    "team": "",
    "country": "Canada",
@@ -1013,15 +1022,6 @@
    "cats": [
     "A",
     "B"
-   ],
-   "entry": null
-  },
-  {
-   "name": "Deniz Günzat Işık",
-   "team": "",
-   "country": "Türkiye",
-   "cats": [
-    "A"
    ],
    "entry": null
   },
@@ -2247,6 +2247,15 @@
     "A"
    ],
    "entry": null
+  },
+  {
+   "name": "Mehrangez Akili",
+   "team": "",
+   "country": "Tajikistan",
+   "cats": [
+    "A"
+   ],
+   "entry": null
   }
  ],
  "entries": {
@@ -2585,6 +2594,41 @@
     {
      "src": "img/dm-mjts-bu-1.jpg",
      "cap": "Presentation sheet — WHAT REMAINS"
+    }
+   ]
+  },
+  "DM-GZT4-MY": {
+   "code": "DM-GZT4-MY",
+   "name": "Deniz Günzat Işık",
+   "country": "Türkiye",
+   "cat": "A",
+   "title": "AFTER ABSENCE",
+   "setting": "Memorial, 5 × 5 m area with Corten steel blades and a water basin",
+   "paras": [
+    "The memorial gives spatial form to the void left by death through subtraction rather than accumulation. The ground itself is torn open like a wound, and the circular order of the Corten steel blades is disrupted. Loss and deformation are expressed at every scale.",
+    "Visitors approach through the Path of Hope, a narrow passage lined with cypresses. In Iranian culture, the cypress symbolises steadfastness, freedom and resistance. The passage opens into the 5 × 5 metre memorial area, offering space for collective remembrance, while facing seats invite quiet reflection.",
+    "Thirty-one radial fissures represent Iran’s provinces and the people who lost their lives there. These two-dimensional traces converge towards the memorial, emerging as three-dimensional steel blades. Individual cut-outs and the evolving patina evoke the singularity of each loss.",
+    "The convergence of the blades and the displaced water basin suggest two distinct foci: loss and life. The basin offers water to birds, expressing the idea that those who are gone can still sustain other lives. Despite the traces left by absence, life goes on."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Corten steel, water basin, cypress passage"
+    ],
+    [
+     "Area",
+     "5 × 5 m"
+    ],
+    [
+     "Sheet",
+     "100 × 70 cm"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-gzt4-my-1.jpg",
+     "cap": "Presentation sheet — AFTER ABSENCE"
     }
    ]
   }
