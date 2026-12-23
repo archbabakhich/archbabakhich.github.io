@@ -64,6 +64,15 @@
    "entry": "DM-ZNKS-TB"
   },
   {
+   "name": "Chee Sing Tan",
+   "team": "",
+   "country": "Malaysia",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-PWTA-Q2"
+  },
+  {
    "name": "Vahid Lashgari",
    "team": "",
    "country": "Canada",
@@ -80,6 +89,15 @@
     "B"
    ],
    "entry": "DM-AAV9-BS"
+  },
+  {
+   "name": "João Maria Teixeira",
+   "team": "",
+   "country": "Portugal",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-MJTS-BU"
   },
   {
    "name": "Eyup Kokel",
@@ -920,15 +938,6 @@
    "name": "Tieme Hendrikus Marie Johannes-Paulus Willems",
    "team": "",
    "country": "Thailand",
-   "cats": [
-    "A"
-   ],
-   "entry": null
-  },
-  {
-   "name": "Chee Sing Tan",
-   "team": "",
-   "country": "Malaysia",
    "cats": [
     "A"
    ],
@@ -2020,15 +2029,6 @@
    "entry": null
   },
   {
-   "name": "João Maria Teixeira",
-   "team": "",
-   "country": "Portugal",
-   "cats": [
-    "B"
-   ],
-   "entry": null
-  },
-  {
    "name": "Baishuo Chen",
    "team": "",
    "country": "United States",
@@ -2060,6 +2060,189 @@
    "name": "590+20",
    "team": "",
    "country": "Iran",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Jean D'amour RUTIKANGA",
+   "team": "Germain HIRWA, AHMED ABDELRAHIM AHMED MOHAMMED",
+   "country": "Rwanda",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Deymemorial",
+   "team": "",
+   "country": "Turkey",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Ali Alinezhad",
+   "team": "",
+   "country": "Iran",
+   "cats": [
+    "B",
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Garam Kim",
+   "team": "",
+   "country": "South Korea",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "BAHAR EFE",
+   "team": "ÖZLEM KAYA, BAHAR EFE",
+   "country": "Türkiye",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Srisha Katkuri",
+   "team": "",
+   "country": "India",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "BAP STUDIO",
+   "team": "Subari, Satrio Damar Dwi Kuncoro",
+   "country": "Indonesia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Sokheang Sothearith",
+   "team": "",
+   "country": "Cambodia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Afra Nur Yüksel",
+   "team": "",
+   "country": "Türkiye",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Seungtaek Kim",
+   "team": "So Hyeon Kim",
+   "country": "South Korea",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Duygu Arslan",
+   "team": "Salih Taşlı",
+   "country": "Türkiye",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Akbar Suvankulov",
+   "team": "",
+   "country": "Uzbekistan",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Polina Rudyk",
+   "team": "",
+   "country": "Russia",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Satwik",
+   "team": "Prarthana parhi",
+   "country": "India",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Gyeongmu Baek",
+   "team": "",
+   "country": "South Korea",
+   "cats": [
+    "A",
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Manuwa Solomon Adedamola",
+   "team": "Adekankun Taiwo Gabriel",
+   "country": "Nigeria",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Hasnur Akter",
+   "team": "",
+   "country": "Bangladesh",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Athanasios Pappas",
+   "team": "",
+   "country": "Germany",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Lawson Wang",
+   "team": "",
+   "country": "Belgium",
+   "cats": [
+    "B"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Hassan Osman Mahmoud",
+   "team": "",
+   "country": "Sudan",
    "cats": [
     "A"
    ],
@@ -2335,6 +2518,73 @@
     {
      "src": "img/dm-aav9-bs-1.jpg",
      "cap": "Presentation sheet — THE SECOND WEIGHT"
+    }
+   ]
+  },
+  "DM-PWTA-Q2": {
+   "code": "DM-PWTA-Q2",
+   "name": "Chee Sing Tan",
+   "country": "Malaysia",
+   "cat": "A",
+   "title": "THE UNBEARABLE WEIGHT OF ANTI-GOVERNMENT PROTESTS SUPPRESSION IN IRAN",
+   "setting": "Rasht Municipality Square, Rasht, Iran",
+   "paras": [
+    "The memorial takes the form of a huge granite stone, 5 m × 5 m × 2.75 m, seemingly floating above the ground. With the density of granite it carries a visual weight of 185 tonnes. It symbolizes the seemingly unbearable weight of the suppression of anti-government protests in Iran, carried out through violent actions against protestors who were mostly unarmed civilians of all ages.",
+    "It is proposed for Rasht Municipality Square, one of the deadliest places of the crackdown, where it is visible from all corners of the square. Visitors may walk beneath the stone to feel its suppressive force. The floor under it is deliberately uneven, so the uneasy ground becomes part of the experience."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Granite-clad stone-like mass, locally sourced granite"
+    ],
+    [
+     "Size",
+     "5 m × 5 m × 2.75 m"
+    ],
+    [
+     "Place",
+     "Rasht Municipality Square, Rasht, Iran"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-pwta-q2-1.jpg",
+     "cap": "Presentation sheet — The Unbearable Weight of Anti-government Protests Suppression in Iran"
+    }
+   ]
+  },
+  "DM-MJTS-BU": {
+   "code": "DM-MJTS-BU",
+   "name": "João Maria Teixeira",
+   "country": "Portugal",
+   "cat": "B",
+   "title": "WHAT REMAINS: THE ARCHITECTURE OF ABSENCE",
+   "setting": "Site-independent installation of mirror-steel sculptures",
+   "paras": [
+    "Art gives space to what is difficult to put into words. WHAT REMAINS translates five stories into five sculptural forms, exploring solidarity, destruction, identity, shelter and collective memory. Rather than depicting suffering, the installation uses architecture to make absence tangible, without prescribing how people should feel.",
+    "A volume removed from a monolith becomes a place to sit. A house-shaped opening creates a welcoming threshold. Mirrored surfaces reflect visitors, the sky and their surroundings. A subtly lowered ground collects rainwater, turning it into a mirror for the sculptures and passing clouds.",
+    "There is no single way to remember. The work offers no right answers, only space: to stand, sit, look, move through or simply stay. Memory is an invitation."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Mirror steel sculptures"
+    ],
+    [
+     "Size",
+     "Elements 4.20–5.00 m high"
+    ],
+    [
+     "Setting",
+     "Site-independent"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-mjts-bu-1.jpg",
+     "cap": "Presentation sheet — WHAT REMAINS"
     }
    ]
   }
