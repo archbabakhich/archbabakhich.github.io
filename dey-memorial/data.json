@@ -46,6 +46,15 @@
    "entry": "DM-FVWW-HF"
   },
   {
+   "name": "Shlomo Rahamim",
+   "team": "",
+   "country": "Mexico",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-JU25-L6"
+  },
+  {
    "name": "Daegyeom Hwang",
    "team": "",
    "country": "Republic of Korea",
@@ -116,6 +125,15 @@
     "B"
    ],
    "entry": "DM-MJTS-BU"
+  },
+  {
+   "name": "Akbar Suvankulov",
+   "team": "",
+   "country": "Uzbekistan",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-K7QU-D5"
   },
   {
    "name": "Eyup Kokel",
@@ -740,15 +758,6 @@
    "name": "Yared Kassahun",
    "team": "",
    "country": "Ethiopia",
-   "cats": [
-    "A"
-   ],
-   "entry": null
-  },
-  {
-   "name": "Shlomo Rahamim",
-   "team": "",
-   "country": "Mexico",
    "cats": [
     "A"
    ],
@@ -2167,15 +2176,6 @@
    "entry": null
   },
   {
-   "name": "Akbar Suvankulov",
-   "team": "",
-   "country": "Uzbekistan",
-   "cats": [
-    "A"
-   ],
-   "entry": null
-  },
-  {
    "name": "Polina Rudyk",
    "team": "",
    "country": "Russia",
@@ -2254,6 +2254,24 @@
    "country": "Tajikistan",
    "cats": [
     "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Sanghamitra Bose",
+   "team": "",
+   "country": "India",
+   "cats": [
+    "A"
+   ],
+   "entry": null
+  },
+  {
+   "name": "Saga",
+   "team": "",
+   "country": "India",
+   "cats": [
+    "B"
    ],
    "entry": null
   }
@@ -2665,6 +2683,76 @@
     {
      "src": "img/dm-vqgn-zu-1.jpg",
      "cap": "Presentation sheet — At Dawn, I See You"
+    }
+   ]
+  },
+  "DM-JU25-L6": {
+   "code": "DM-JU25-L6",
+   "name": "Shlomo Rahamim",
+   "country": "Mexico",
+   "cat": "A",
+   "title": "Until We Return",
+   "setting": "Marktplatz, Düsseldorf, Germany (proposed first site) and Shahrdari Square, Rasht, Iran (possible return)",
+   "paras": [
+    "In Düsseldorf, people gathered to mourn in public. In Iran, Setayesh Sousanabadi’s family was denied that right, according to Hengaw. Setayesh was from Arak. Security forces killed her in Rasht in January 2026. The memorial begins on Marktplatz, where people lit candles on 26 January. From the bench, a slit in the bronze frames the town hall steps. Move around the post and her name comes into view, lit from within.",
+    "In Düsseldorf, a bronze line points towards Rasht. If it becomes safe and families and residents agree, the same walls, benches and post can travel there. In January, crowds were driven from Rasht’s municipal square towards the bazaar, which burned. Where people were once trapped, four openings let each visitor choose how to leave. In Rasht, the bronze line runs from the names towards the fountain. It ends at the threshold."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Folded stainless steel, bronze post, oak seat"
+    ],
+    [
+     "Area",
+     "5 × 5 m"
+    ],
+    [
+     "Sheet",
+     "100 × 70 cm"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-ju25-l6-1.jpg",
+     "cap": "Presentation sheet — Until We Return"
+    }
+   ]
+  },
+  "DM-K7QU-D5": {
+   "code": "DM-K7QU-D5",
+   "name": "Akbar Suvankulov",
+   "country": "Uzbekistan",
+   "cat": "A",
+   "title": "Until Every Name",
+   "setting": "Mashhad (Haft-e Tir Boulevard, Laleh Park) and Shiraz (Qadamgah Street)",
+   "paras": [
+    "Many families of the people killed in Iran in January 2026 were denied public mourning, and many graves remain unmarked. No list of names is complete, so this memorial begins without one.",
+    "Until Every Name is a room of four brick walls, open to the sky. The bricks are blank clay, each threaded on a steel rod and free to turn. One brick stands for one person. While the name is unknown the brick stays closed, and the wall stays closed with it.",
+    "When a family wishes a name to be read, they write it on two small tiles at the stone in the centre. The tiles are glazed, fired and set into the ends of a brick, and they turn the brick by hand. The name can be read from the room and from the street. Beside it the wall opens. Over the years the room grows brighter, because people have been named.",
+    "Anyone may add a blank brick for someone they never met. It weighs 3.6 kg and is carried in with both hands. The frame has 3,380 places. This is not a count of the dead. The upper rows wait empty, because nobody can yet say the list is complete.",
+    "The walls slide past each other and leave a gap at every corner. There are no doors and no dead end. One person can stand close to one brick; a group can gather around the stone. One line is cut into it, in Persian and English: Here no one stays nameless.",
+    "The room is placed twice, in Mashhad and in Shiraz, where one man carried a stranger and another opened his door. Until it can stand there, its walls unbolt and it can wait in other cities."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Clay brick, steel frame"
+    ],
+    [
+     "Area",
+     "4.97 × 4.97 m"
+    ],
+    [
+     "Sheet",
+     "100 × 70 cm"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-k7qu-d5-1.jpg",
+     "cap": "Presentation sheet — Until Every Name"
     }
    ]
   }
