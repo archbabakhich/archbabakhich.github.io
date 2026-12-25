@@ -28,6 +28,15 @@
    "entry": "DM-FXC3-BD"
   },
   {
+   "name": "Ubaidullah Afzal",
+   "team": "",
+   "country": "United Arab Emirates",
+   "cats": [
+    "A"
+   ],
+   "entry": "DM-NDLL-VL"
+  },
+  {
    "name": "Thomas Miller",
    "team": "",
    "country": "United States",
@@ -458,15 +467,6 @@
    "name": "Angel Jhoan Chavez Beltran",
    "team": "Santiago Montoya Henao",
    "country": "Colombia",
-   "cats": [
-    "A"
-   ],
-   "entry": null
-  },
-  {
-   "name": "Ubaidullah Afzal",
-   "team": "",
-   "country": "United Arab Emirates",
    "cats": [
     "A"
    ],
@@ -2762,6 +2762,42 @@
     {
      "src": "img/dm-k7qu-d5-1.jpg",
      "cap": "Presentation sheet — Until Every Name"
+    }
+   ]
+  },
+  "DM-NDLL-VL": {
+   "code": "DM-NDLL-VL",
+   "name": "Ubaidullah Afzal",
+   "country": "United Arab Emirates",
+   "cat": "A",
+   "title": "The Hour the Country Went Dark",
+   "setting": "Municipality Square, Rasht",
+   "paras": [
+    "At around 20:00 on 18 Dey 1404 (8 January 2026), Iran's internet went dark. In the hours that followed, protesters were killed across the country. In Rasht, people had gathered in Municipality Square; a short walk away, the bazaar burned.",
+    "The memorial is a 5 × 5 m room of charred timber fins standing on a stone plinth in that square, the burnt wood of the bazaar remembered as a wall. The fins rise towards one corner like heat, to a maximum of 6 m. Three of them are broken. Their stumps remain in three walls; the fins themselves have fallen.",
+    "Two of the fallen fins, cast in bronze, lie on the floor as the hands of a clock cut into the stone. They read 20:00, the hour the country went dark. The third stands snapped at the centre as the pivot. The minute hand points across the square to the bazaar.",
+    "Every night at 20:00 every light in the memorial goes out for sixty seconds. Then, from each broken fin, a narrow amber beam rises into the sky: what was cut off still reaches upward. On 18 and 19 Dey the beams burn all night.",
+    "There are no portraits and no images of violence. Visitors enter through a narrow gap, stand in a dark, slatted room open to the sky, and read the time on the floor. The memorial asks only that the hour be remembered."
+   ],
+   "facts": [
+    [
+     "Medium",
+     "Charred timber, cast bronze, stone plinth"
+    ],
+    [
+     "Area",
+     "5 × 5 m"
+    ],
+    [
+     "Sheet",
+     "100 × 70 cm"
+    ]
+   ],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-ndll-vl-1.jpg",
+     "cap": "Presentation sheet — The Hour the Country Went Dark"
     }
    ]
   }
