@@ -118,6 +118,15 @@
    "entry": "DM-6VSD-K8"
   },
   {
+   "name": "Abdul Hanan",
+   "team": "",
+   "country": "Pakistan",
+   "cats": [
+    "B"
+   ],
+   "entry": "DM-JNKY-F2"
+  },
+  {
    "name": "Tarpan",
    "team": "",
    "country": "South Korea",
@@ -1792,15 +1801,6 @@
    "entry": null
   },
   {
-   "name": "Abdul Hanan",
-   "team": "",
-   "country": "Pakistan",
-   "cats": [
-    "B"
-   ],
-   "entry": null
-  },
-  {
    "name": "Konstantin Zhechev",
    "team": "",
    "country": "Bulgaria",
@@ -2798,6 +2798,26 @@
     {
      "src": "img/dm-ndll-vl-1.jpg",
      "cap": "Presentation sheet — The Hour the Country Went Dark"
+    }
+   ]
+  },
+  "DM-JNKY-F2": {
+   "code": "DM-JNKY-F2",
+   "name": "Abdul Hanan",
+   "country": "Pakistan",
+   "cat": "B",
+   "title": "The Door Left Open",
+   "setting": "Site-independent: garden, plaza or interior",
+   "paras": [
+    "The Door Left Open answers Story IV. A small flower shop is built for gentle things: water, stems, morning light. On one evening its door became a refuge, opened to strangers running from danger. This work is only that door, left ajar. Warm light falls across the threshold, and a single row of flowers stands where people once passed through. There is no figure and no inscription, because the act needs neither. Visitors may stand in the light or pass through slowly; both are forms of remembrance.",
+    "The model is wood and translucent acrylic, 60 centimetres high, and can be built full size at 210 centimetres for a garden, plaza or interior. A refuge does not have to be large to matter. It only has to be open."
+   ],
+   "facts": [],
+   "note": "",
+   "imgs": [
+    {
+     "src": "img/dm-jnky-f2-1.jpg",
+     "cap": "Presentation board — The Door Left Open"
     }
    ]
   }
